@@ -1,6 +1,7 @@
 import React, { Component } from 'react'
 // import PropTypes from 'prop-types'
 import { } from 'antd'
+import AdvancedTable from '@components/tableList/AdvancedTable'
 // import {connect} from 'react-redux'
 // import {} from '@actions/xxx'
 
@@ -28,7 +29,8 @@ export default class app extends Component {
   render() {
     return (
       <div className="page">
-        示范页面excample
+        <h1>高级表格组件示例</h1>
+        <AdvancedTable />
       </div>
     )
   }

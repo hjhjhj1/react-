@@ -14,7 +14,7 @@ try {
   selfIp = 'localhost'
 }
 
-const PORT = 8888
+const PORT = 8080
 // 精确的获取本机ip地址
 function getIpAddress () {
   const interfaces = require('os').networkInterfaces
