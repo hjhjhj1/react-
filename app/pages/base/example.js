@@ -1,4 +1,5 @@
 import React, { Component } from 'react'
+import AdvancedTable from '@components/tableList/advancedTable'
 // import PropTypes from 'prop-types'
 import { Button } from 'antd'
 // import {connect} from 'react-redux'
@@ -34,10 +35,8 @@ export default class app extends Component {
   render() {
     return (
       <div className="page">
-        示范页面
-        <div>
-          <Button onClick={this.onClickSend}>发送</Button>
-        </div>
+        <h1>高级表格示例</h1>
+        <AdvancedTable />
       </div>
     )
   }
